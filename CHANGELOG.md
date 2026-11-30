@@ -14,8 +14,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - None yet
 
 ### Fixed
+- None yet
+
+## [0.8.1] - 2026-11-30
+
+### Fixed
 - Per-test timeout exceptions are now pytest failures, allowing pytest to continue fixture finalization after a timeout.
 - Duplicate monitor/kernel SIGALRM delivery no longer interrupts cleanup after the first timeout. The one-shot handler is rearmed for each retry and the original signal handler is restored after the test protocol.
+- `app_version` setting now matches the package version (was stuck at 0.7.2).
 
 ## [0.8.0] - 2026-04-07
 
@@ -191,7 +197,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Configurable monitoring intervals and thresholds via settings
 - Comprehensive test suite covering all features including CI multiplier, retry logic, stall detection, and xdist integration
 
-[Unreleased]: https://github.com/l0kifs/pytest-vigil/compare/v0.8.0...HEAD
+[Unreleased]: https://github.com/l0kifs/pytest-vigil/compare/v0.8.1...HEAD
+[0.8.1]: https://github.com/l0kifs/pytest-vigil/compare/v0.8.0...v0.8.1
 [0.8.0]: https://github.com/l0kifs/pytest-vigil/compare/v0.7.2...v0.8.0
 [0.7.2]: https://github.com/l0kifs/pytest-vigil/compare/v0.7.1...v0.7.2
 [0.6.2]: https://github.com/l0kifs/pytest-vigil/compare/v0.6.1...v0.6.2
